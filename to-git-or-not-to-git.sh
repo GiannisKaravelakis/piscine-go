@@ -5,6 +5,8 @@ gender=$(curl -s https://platform.zone01.gr/assets/superhero/all.json | jq '.[] 
 name=${name//\"/}
 gender=${gender//\"/}
 
-echo "$name"
-echo "$power"
-echo "$gender"
+#printf "$name"
+#printf "$power"
+#printf "$gender"
+
+printf "%s\n%d\n%s" "$name" "$power" "$gender"
