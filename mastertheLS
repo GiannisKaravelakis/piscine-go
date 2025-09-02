@@ -4,7 +4,7 @@
 ls -p | grep -v '/\.' | 
 # Sort by access time (newest first)
 xargs stat -c '%X %n' | 
-sort -rn | 
+sort -n | 
 cut -d' ' -f2- |
 # Join with commas and ensure dirs end with /
 paste -sd ','
