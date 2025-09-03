@@ -3,7 +3,7 @@ package piscine
 import "github.com/01-edu/z01"
 
 func PrintComb() {
-	for i := 100; i < 1000; i++ {
+	for i := 0; i < 1000; i++ {
 
 		hun := i / 100
 		up := i % 100
@@ -11,13 +11,13 @@ func PrintComb() {
 		up = up % 10
 
 		if hun < dec && dec < up {
-			z01.PrintRune(rune(hun))
-			z01.PrintRune(rune(dec))
-			z01.PrintRune(rune(up))
+			z01.PrintRune(rune('0' + hun))
+			z01.PrintRune(rune('0' + dec))
+			z01.PrintRune(rune('0' + up))
+			z01.PrintRune(',')
+			z01.PrintRune(' ')
 		}
 
-		z01.PrintRune(',')
-		z01.PrintRune(' ')
 	}
 	z01.PrintRune('\n')
 }
