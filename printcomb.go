@@ -1,8 +1,6 @@
 package PrintComb
 
-import (
-	"github.com/01-edu/z01"
-)
+import "github.com/01-edu/z01"
 
 func PrintComb() {
 	for i := 100; i < 1000; i++ {
