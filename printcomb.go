@@ -14,8 +14,10 @@ func PrintComb() {
 			z01.PrintRune(rune('0' + hun))
 			z01.PrintRune(rune('0' + dec))
 			z01.PrintRune(rune('0' + up))
-			z01.PrintRune(',')
-			z01.PrintRune(' ')
+			if i != 789 {
+				z01.PrintRune(',')
+				z01.PrintRune(' ')
+			}
 		}
 
 	}
