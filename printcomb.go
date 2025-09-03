@@ -1,8 +1,8 @@
-package main
+package PrintComb
 
 import "github.com/01-edu/z01"
 
-func main() {
+func PrintComb() {
 	for i := 100; i < 1000; i++ {
 
 		var hun int = i / 100
