@@ -7,8 +7,7 @@ func PrintComb2() {
 
 	for i := 0; i < 98; i++ {
 		for y := 1; y < 99; y++ {
-
-			if i != y {
+			if i != y && i < y {
 				if firstPrint {
 					z01.PrintRune(',')
 					z01.PrintRune(' ')
@@ -23,9 +22,9 @@ func PrintComb2() {
 				z01.PrintRune(rune(' '))
 				z01.PrintRune(rune('0' + dec2))
 				z01.PrintRune(rune('0' + up2))
-			}
-			firstPrint = true
 
+				firstPrint = true
+			}
 		}
 	}
 	z01.PrintRune('\n')
