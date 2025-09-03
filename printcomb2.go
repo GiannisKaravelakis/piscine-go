@@ -5,8 +5,8 @@ import "github.com/01-edu/z01"
 func PrintComb2() {
 	firstPrint := false
 
-	for i := 0; i < 99; i++ {
-		for y := 0; y < 99; y++ {
+	for i := 0; i < 98; i++ {
+		for y := 1; y < 99; y++ {
 
 			if i != y {
 				if firstPrint {
