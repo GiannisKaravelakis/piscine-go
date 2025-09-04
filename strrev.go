@@ -1,7 +1,7 @@
 package piscine
 
 func StrRev(s string) string {
-	c := StrLen(s)
+	c := StrLen(s) - 1
 
 	srune := []byte(s)
 	var res byte
