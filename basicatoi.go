@@ -13,7 +13,7 @@ func BasicAtoi(s string) int {
 	result := 0
 
 	for i := 0; i <= c; i++ {
-		result += int(res[i])*10 ^ i
+		result += int(res[i]) * (10 ^ i)
 	}
 
 	return result
