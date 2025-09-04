@@ -1,9 +1,9 @@
 package piscine
 
-import "fmt"
+import "github.com/01-edu/z01"
 
 func PrintStr(s string) {
 	for _, run := range s {
-		fmt.Print(run)
+		z01.PrintRune(run)
 	}
 }
