@@ -7,5 +7,5 @@ import (
 )
 
 func main() {
-	fmt.Println(piscine.BasicAtoi("12"))
+	fmt.Println(piscine.BasicAtoi("00001235"))
 }
