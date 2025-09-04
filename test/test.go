@@ -1,9 +1,15 @@
 package main
 
-import "piscine"
+import (
+	"fmt"
+
+	"piscine"
+)
 
 func main() {
-	piscine.PrintComb2()
-	piscine.PrintCombN(3)
-	piscine.PrintCombN(9)
+	a := 13
+	b := 2
+	piscine.UltimateDivMod(&a, &b)
+	fmt.Println(a)
+	fmt.Println(b)
 }
