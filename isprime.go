@@ -5,7 +5,7 @@ func IsPrime(nb int) bool {
 
 	if nb <= 1 {
 		return false
-	} else if nb > 1 {
+	} else if nb > 2 {
 		counter := (nb / 2)
 
 		for i := 2; i <= counter+1; i++ {
