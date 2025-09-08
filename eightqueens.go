@@ -44,3 +44,51 @@ func isSafe(positions []int, row, col int) bool {
 	}
 	return true
 }
+
+/*package piscine
+
+import "github.com/01-edu/z01"
+
+func EightQueens() {
+n := 8
+cols := make([]bool, n)
+diag1 := make([]bool, 2n-1)
+diag2 := make([]bool, 2n-1)
+pos := make([]int, n)
+
+var solve func(row int)
+solve = func(row int) {
+	// printt
+	if row == n {
+		for i := 0; i < n; i++ {
+			z01.PrintRune(rune('0' + pos[i]))
+		}
+		z01.PrintRune('\n')
+		return
+	}
+
+	for col := 0; col < n; col++ {
+		// calculate diagonals
+		d1 := row + col
+		d2 := row - col + (n - 1)
+		// if not queen and free d1 and free d2
+		if !cols[col] && !diag1[d1] && !diag2[d2] {
+			// queen is captured
+			pos[row] = col + 1
+			// the cells are now full
+			cols[col] = true
+			diag1[d1] = true
+			diag2[d2] = true
+			// next queen
+			solve(row + 1)
+			// if queen not found the cells are empty
+			cols[col] = false
+			diag1[d1] = false
+			diag2[d2] = false
+		}
+	}
+}
+
+solve(0)
+
+}*/
