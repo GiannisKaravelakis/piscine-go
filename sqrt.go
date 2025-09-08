@@ -6,7 +6,7 @@ func Sqrt(nb int) int {
 
 	if nb > 0 {
 		for i := counter; i > 0; i-- {
-			if counter*counter == nb {
+			if (counter * counter) == nb {
 				result = counter
 			}
 		}
