@@ -3,8 +3,8 @@ package piscine
 func FindNextPrime(nb int) int {
 	result := 0
 
-	if IsPrime(nb + 1) {
-		result = nb + 1
+	if IsPrime(nb) {
+		result = nb
 	} else {
 		result = FindNextPrime(nb + 1)
 	}
