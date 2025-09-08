@@ -2,11 +2,14 @@ package piscine
 
 func FindNextPrime(nb int) int {
 	result := 0
-
-	if IsPrime(nb) {
-		result = nb
+	if nb > 0 {
+		if IsPrime(nb) {
+			result = nb
+		} else {
+			result = FindNextPrime(nb + 1)
+		}
+		return result
 	} else {
-		result = FindNextPrime(nb + 1)
+		return 0
 	}
-	return result
 }
