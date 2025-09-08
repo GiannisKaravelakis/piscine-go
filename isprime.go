@@ -3,7 +3,7 @@ package piscine
 func IsPrime(nb int) bool {
 	result := 0
 
-	if nb < 1 {
+	if nb <= 1 {
 		return false
 	} else if nb > 1 {
 		counter := (nb / 2)
