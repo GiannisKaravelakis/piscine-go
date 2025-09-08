@@ -10,6 +10,6 @@ func FindNextPrime(nb int) int {
 		}
 		return result
 	} else {
-		return 0
+		return 2
 	}
 }
