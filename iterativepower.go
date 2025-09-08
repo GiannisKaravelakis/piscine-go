@@ -8,7 +8,7 @@ func IterativePower(nb int, power int) int {
 	} else if power == 0 {
 		return 1
 	} else {
-		for i := nb; i > 1; i-- {
+		for i := power; i > 1; i-- {
 			result *= result
 		}
 	}
