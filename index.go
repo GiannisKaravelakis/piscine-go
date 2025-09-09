@@ -22,6 +22,8 @@ func Index(s string, toFind string) int {
 			if condition && condition2 {
 				return index
 			}
+		} else {
+			return 0
 		}
 	}
 
