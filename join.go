@@ -6,7 +6,7 @@ func Join(strs []string, sep string) string {
 
 	for _, word := range strs {
 		if first {
-			result += sep + word
+			result += word
 			first = false
 		} else {
 			result += sep + word
