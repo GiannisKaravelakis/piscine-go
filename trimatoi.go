@@ -9,9 +9,7 @@ func TrimAtoi(s string) int {
 	for _, character := range s {
 		if resultString == "" && character == 45 {
 			isNegative = true
-		} else if character == 48 && (resultString != "" || resultString != "-") {
-			resultString += string(character)
-		} else if character >= 49 && character <= 57 {
+		} else if character >= 48 && character <= 57 {
 			resultString += string(character)
 		}
 	}
