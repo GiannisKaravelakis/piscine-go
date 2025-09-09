@@ -6,12 +6,14 @@ func Index(s string, toFind string) int {
 
 	for index, character := range s {
 		if character == rune(toFind[0]) {
-			for plusIndex, findchar := range toFind {
-				if findchar == rune(s[index+plusIndex]) {
-					condition = true
-				} else {
-					condition = false
-					condition2 = false
+			if len(s)-(index+1)-len(toFind) >= 0 {
+				for plusIndex, findchar := range toFind {
+					if findchar == rune(s[index+plusIndex]) {
+						condition = true
+					} else {
+						condition = false
+						condition2 = false
+					}
 				}
 			}
 		}
