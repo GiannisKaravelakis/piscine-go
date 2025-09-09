@@ -14,6 +14,8 @@ func Capitalize(s string) string {
 			} else {
 				resultString += string(character)
 			}
+		} else {
+			resultString += string(character)
 		}
 	}
 
