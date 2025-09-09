@@ -1,8 +1,10 @@
 package piscine
 
 func LastRune(s string) rune {
-	for index, character := range s {
-		if index == len(s) {
+	srunes := []rune(s)
+
+	for index, character := range srunes {
+		if index == len(srunes) {
 			return character
 		}
 	}
