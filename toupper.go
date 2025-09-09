@@ -10,4 +10,6 @@ func ToUpper(s string) string {
 			result += string(character)
 		}
 	}
+
+	return result
 }
