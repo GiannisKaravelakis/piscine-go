@@ -1,18 +1,23 @@
 package piscine
 
-import "github.com/01-edu/z01"
+import (
+	"github.com/01-edu/z01"
+)
 
 func PrintNbrBase(nbr int, base string) {
-	BaseType := len(base)
 	Negative := false
-	Balance := nbr
-	PositionResult := 0
-	resultBack := ""
+	var Balance uint
 
 	if nbr < 0 {
 		Negative = true
-		Balance *= -1
+		Balance = uint(-nbr)
+	} else {
+		Balance = uint(nbr)
 	}
+
+	BaseType := uint(len(base))
+	PositionResult := 0
+	resultBack := ""
 
 	if len(base) < 2 {
 		z01.PrintRune('N')
@@ -37,7 +42,7 @@ func PrintNbrBase(nbr int, base string) {
 	}
 
 	for Balance != 0 {
-		PositionResult = Balance % BaseType
+		PositionResult = int(Balance % BaseType)
 		Balance = Balance / BaseType
 
 		resultBack += string(base[PositionResult])
