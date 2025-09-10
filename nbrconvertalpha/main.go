@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"os"
 
 	"github.com/01-edu/z01"
@@ -43,9 +42,7 @@ func main() {
 				} else {
 					power = 1
 				}
-				fmt.Print(result)
 				result += number
-				fmt.Print(result)
 			}
 
 			if isNegative {
