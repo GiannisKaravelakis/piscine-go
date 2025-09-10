@@ -9,7 +9,6 @@ import (
 func main() {
 	BaseNumber := 96
 	BaseIndex := 1
-	Number := 0
 	flagNumber := true
 	isNegative := false
 
@@ -50,12 +49,14 @@ func main() {
 					result *= -1
 				}
 
-				if Number < 0 || Number > 26 {
+				if result < 0 || result > 26 {
 					z01.PrintRune(' ')
 				} else {
-					z01.PrintRune(rune(BaseNumber + Number))
+					z01.PrintRune(rune(BaseNumber + result))
 				}
 			}
 		}
 	}
+
+	z01.PrintRune('\n')
 }
