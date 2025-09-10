@@ -70,6 +70,5 @@ func main() {
 	for _, printCharacter := range result {
 		z01.PrintRune(printCharacter)
 	}
-	fmt.Println(len(os.Args))
 	fmt.Println()
 }
