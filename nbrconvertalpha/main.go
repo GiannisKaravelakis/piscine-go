@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"os"
 
 	"github.com/01-edu/z01"
@@ -17,10 +18,10 @@ func main() {
 		BaseIndex = 2
 	}
 
-	for i := BaseIndex; i <= len(os.Args); i++ {
+	for i := BaseIndex; i < len(os.Args); i++ {
 
 		for index, character := range os.Args[i] {
-			if (character < 48 || character > 57) && flagNumber && (index == 0 && character != 45) {
+			if (character < 48 || character > 57) && flagNumber && (index != 0 && character != 45) {
 				flagNumber = false
 			} else if index == 0 && character == 45 {
 				isNegative = true
@@ -33,8 +34,8 @@ func main() {
 			power := 0
 			result := 0
 
-			for _, character := range os.Args[i] {
-				number := (int(character - '0'))
+			for j := len(os.Args[i]); j > 0; j-- {
+				number := int(os.Args[i][j])
 
 				if power > 0 {
 					power *= 10
@@ -42,8 +43,9 @@ func main() {
 				} else {
 					power = 1
 				}
-
+				fmt.Print(result)
 				result += number
+				fmt.Print(result)
 			}
 
 			if isNegative {
