@@ -47,18 +47,18 @@ func main() {
 			}
 
 		}
-
-		if len(os.Args) < 2 || argument == "--help" || argument == "-h" {
+		// help case
+		if argument == "--help" || argument == "-h" {
 			PrintHelp()
 			return
 		}
 	}
-
+	// if length less than 2 print help
 	if len(os.Args) < 2 {
 		PrintHelp()
 		return
 	}
-
+	//print result
 	for _, printCharacter := range result {
 		z01.PrintRune(printCharacter)
 	}
