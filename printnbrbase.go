@@ -56,3 +56,66 @@ func PrintNbrBase(nbr int, base string) {
 		z01.PrintRune(rune(resultBack[x]))
 	}
 }
+
+/*package piscine
+
+import "github.com/01-edu/z01"
+
+func PrintNbrBase(nbr int, base string) {
+if !isValid(base) {
+z01.PrintRune('N')
+z01.PrintRune('V')
+return
+}
+
+baseLen := len([]rune(base))
+
+if nbr == 0 {
+	z01.PrintRune([]rune(base)[0])
+	return
+}
+
+if nbr < 0 {
+	z01.PrintRune('-')
+	nbr = -nbr
+}
+
+var digits []rune
+
+for nbr > 0 {
+	remainder := nbr % baseLen
+	digits = append(digits, rune(base[remainder]))
+	nbr = nbr / baseLen
+}
+
+for i := len(digits) - 1; i >= 0; i-- {
+	z01.PrintRune(digits[i])
+}
+
+}
+
+func isValid(base string) bool {
+if len(base) < 2 {
+return false
+}
+
+baseRune := []rune(base)
+
+for i := 0; i < len(baseRune); i++ {
+	if baseRune[i] == '-' || baseRune[i] == '+' {
+		return false
+	}
+}
+
+seen := make(map[rune]bool)
+
+for _, r := range base {
+	if seen[r] {
+		return false
+	}
+	seen[r] = true
+}
+
+return true
+
+}*/
