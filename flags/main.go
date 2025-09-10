@@ -61,5 +61,5 @@ func main() {
 		z01.PrintRune(printCharacter)
 	}
 
-	fmt.Println(len(os.Args))
+	fmt.Println()
 }
