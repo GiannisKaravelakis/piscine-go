@@ -7,8 +7,8 @@ import (
 )
 
 func main() {
-	for i := 1; i < len(os.Args)-1; i++ {
-		for j := 1; j < len(os.Args)-i-1; j++ {
+	for i := 1; i < len(os.Args); i++ {
+		for j := 1; j < len(os.Args)-i; j++ {
 			if os.Args[j][0] > os.Args[j+1][0] {
 				os.Args[j], os.Args[j+1] = os.Args[j+1], os.Args[j]
 			}
