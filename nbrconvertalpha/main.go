@@ -17,7 +17,7 @@ func main() {
 		BaseIndex = 2
 	}
 
-	for i := BaseIndex; i < len(os.Args); i++ {
+	for i := BaseIndex; i <= len(os.Args); i++ {
 
 		for index, character := range os.Args[i] {
 			if (character < 48 || character > 57) && flagNumber && (index == 0 && character != 45) {
