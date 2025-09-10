@@ -33,7 +33,7 @@ func main() {
 			power := 0
 			result := 0
 
-			for j := len(os.Args[i]); j > 0; j-- {
+			for j := len(os.Args[i]) - 1; j >= 0; j-- {
 				number := (int(os.Args[i][j] - '0'))
 
 				if power > 0 {
