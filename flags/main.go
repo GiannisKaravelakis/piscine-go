@@ -46,7 +46,7 @@ func main() {
 
 		}
 
-		if len(os.Args) == 1 || argument == "--help" || argument == "-h" {
+		if len(os.Args) < 1 || argument == "--help" || argument == "-h" {
 			fmt.Println("--insert")
 			fmt.Println("  -i")
 			fmt.Println("	 This flag inserts the string into the string passed as argument.")
