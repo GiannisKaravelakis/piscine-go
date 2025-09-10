@@ -19,5 +19,7 @@ func main() {
 		for y := 0; y < len(os.Args[x]); y++ {
 			z01.PrintRune(rune(os.Args[x][y]))
 		}
+
+		z01.PrintRune('\n')
 	}
 }
