@@ -17,7 +17,9 @@ func main() {
 			if argument[0:8] == "--insert" {
 				result += argument[9:]
 			}
-		} else if len(argument) > 3 {
+		}
+
+		if len(argument) > 3 {
 			if argument[0:2] == "-i" {
 				result += argument[3:]
 			}
