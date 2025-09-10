@@ -44,19 +44,18 @@ func main() {
 				}
 
 				result += number
+			}
 
-				if isNegative {
-					result *= -1
-				}
+			if isNegative {
+				result *= -1
+			}
 
-				if result < 0 || result > 26 {
-					z01.PrintRune(' ')
-				} else {
-					z01.PrintRune(rune(BaseNumber + result))
-				}
+			if result < 0 || result > 26 {
+				z01.PrintRune(' ')
+			} else {
+				z01.PrintRune(rune(BaseNumber + result))
 			}
 		}
 	}
-
 	z01.PrintRune('\n')
 }
