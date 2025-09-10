@@ -1,14 +1,6 @@
 package piscine
 
 func AtoiBase(s string, base string) int {
-	Negative := false
-	BasePotion := 0
-
-	if s[1] == '-' {
-		Negative = true
-		BasePotion = 1
-	}
-
 	BaseType := len(base)
 	power := 0
 	resultNumber := 0
@@ -29,7 +21,7 @@ func AtoiBase(s string, base string) int {
 		}
 	}
 
-	for j := len(s) - 1; j >= BasePotion; j-- {
+	for j := len(s) - 1; j >= 0; j-- {
 		for x := 0; x < len(base); x++ {
 			if s[j] == base[x] {
 				number := x
@@ -43,10 +35,6 @@ func AtoiBase(s string, base string) int {
 				resultNumber += number
 			}
 		}
-	}
-
-	if Negative {
-		resultNumber *= -1
 	}
 
 	return resultNumber
