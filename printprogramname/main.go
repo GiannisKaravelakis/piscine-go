@@ -7,7 +7,7 @@ import (
 )
 
 func main() {
-	for _, character := range os.Args[1] {
+	for _, character := range os.Args[0] {
 		z01.PrintRune(character)
 	}
 }
