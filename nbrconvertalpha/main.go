@@ -3,8 +3,6 @@ package main
 import (
 	"os"
 
-	"piscine"
-
 	"github.com/01-edu/z01"
 )
 
@@ -12,6 +10,8 @@ func main() {
 	BaseNumber := 96
 	BaseIndex := 1
 	Number := 0
+	flagNumber := true
+	isNegative := false
 
 	if os.Args[1] == "--upper" {
 		BaseNumber = 64
@@ -20,17 +20,41 @@ func main() {
 
 	for i := BaseIndex; i < len(os.Args); i++ {
 
-		flag := piscine.IsNumeric(os.Args[i])
+		for index, character := range os.Args[i] {
+			if (character < 48 || character > 57) && flagNumber && (index == 0 && character != 45) {
+				flagNumber = false
+			} else if index == 0 && character == 45 {
+				isNegative = true
+			}
+		}
 
-		if !flag {
+		if !flagNumber {
 			z01.PrintRune(' ')
 		} else {
-			Number = piscine.Atoi(os.Args[i])
+			power := 0
+			result := 0
 
-			if Number < 0 || Number > 26 {
-				z01.PrintRune(' ')
-			} else {
-				z01.PrintRune(rune(BaseNumber + Number))
+			for _, character := range os.Args[i] {
+				number := (int(character - '0'))
+
+				if power > 0 {
+					power *= 10
+					number *= power
+				} else {
+					power = 1
+				}
+
+				result += number
+
+				if isNegative {
+					result *= -1
+				}
+
+				if Number < 0 || Number > 26 {
+					z01.PrintRune(' ')
+				} else {
+					z01.PrintRune(rune(BaseNumber + Number))
+				}
 			}
 		}
 	}
