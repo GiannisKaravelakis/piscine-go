@@ -20,7 +20,7 @@ func Split(s, sep string) []string {
 					}
 				}
 			} else {
-				indexEnd = len(s) - 1
+				indexEnd = len(s)
 				resultSlice = append(resultSlice, s[indexStart:indexEnd])
 				end = true
 			}
