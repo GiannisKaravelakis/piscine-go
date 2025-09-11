@@ -8,6 +8,9 @@ func SplitWhiteSpaces(s string) []string {
 	for index, character := range s {
 		if character == ' ' || index == len(s)-1 {
 			indexEnd = index
+			if index == len(s)-1 {
+				indexEnd++
+			}
 			result = append(result, s[indexStart:indexEnd])
 			indexStart = indexEnd + 1
 		}
