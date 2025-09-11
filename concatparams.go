@@ -1,10 +1,10 @@
 package piscine
 
 func ConcatParams(args []string) string {
-	result := ""
+	resultRange := make([]string, (len(args)*2)-1)
 
 	for i := 0; i < len(args); i++ {
-		result += args[i]
+		resultRange += args[i]
 		result += "\n"
 	}
 
