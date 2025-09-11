@@ -7,7 +7,7 @@ func SplitWhiteSpaces(s string) []string {
 
 	for index, character := range s {
 		if character == ' ' || index == len(s)-1 {
-			if s[index-1] != ' ' {
+			if s[index-1] == ' ' {
 				indexStart++
 			} else {
 				indexEnd = index
