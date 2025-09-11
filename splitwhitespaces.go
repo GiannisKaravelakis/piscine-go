@@ -6,13 +6,15 @@ func SplitWhiteSpaces(s string) []string {
 	indexEnd := 0
 
 	for index, character := range s {
-		if character == ' ' || index == len(s)-1 {
+		if (character == ' ' || index == len(s)-1) && s[index-1] != ' ' {
 			indexEnd = index
 			if index == len(s)-1 {
 				indexEnd++
 			}
 			result = append(result, s[indexStart:indexEnd])
 			indexStart = indexEnd + 1
+		} else {
+			indexStart++
 		}
 	}
 
