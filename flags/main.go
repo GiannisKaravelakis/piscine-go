@@ -58,7 +58,7 @@ func main() {
 		PrintHelp()
 		return
 	}
-	//print result
+	// print result
 	for _, printCharacter := range result {
 		z01.PrintRune(printCharacter)
 	}
