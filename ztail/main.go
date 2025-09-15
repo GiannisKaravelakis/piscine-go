@@ -22,7 +22,6 @@ func main() {
 			power *= 10
 		}
 	}
-	startIndex := number + 1
 
 	for _, arg := range args {
 		file, err := os.Open(arg)
@@ -39,7 +38,7 @@ func main() {
 			file.Read(arr)
 
 			result := ""
-			for _, char := range arr[len(arr)-startIndex:] {
+			for _, char := range arr[len(arr)-number:] {
 				result += string(char)
 			}
 
