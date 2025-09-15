@@ -8,6 +8,7 @@ import (
 func main() {
 	args := os.Args[3:]
 	flag := false
+	startIndex := 0
 
 	power := 0
 	numberString := os.Args[2]
@@ -43,9 +44,9 @@ func main() {
 			result := ""
 
 			if len(arr)-number < 0 {
-				startIndex := 0
+				startIndex = 0
 			} else {
-				startIndex := len(arr) - number
+				startIndex = len(arr) - number
 			}
 
 			for _, char := range arr[startIndex:] {
