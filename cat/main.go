@@ -15,7 +15,9 @@ func main() {
 		file, err := os.Open(os.Args[i])
 		if err != nil {
 			os.Stderr.WriteString("ERROR: " + err.Error() + "\n")
-			os.Exit(1)
+			if i == len(args)-1 {
+				os.Exit(1)
+			}
 		} else {
 			io.Copy(os.Stdout, file)
 		}
