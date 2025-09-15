@@ -41,7 +41,14 @@ func main() {
 			file.Read(arr)
 
 			result := ""
-			for _, char := range arr[len(arr)-number:] {
+
+			if len(arr)-number < 0 {
+				startIndex := 0
+			} else {
+				startIndex := len(arr) - number
+			}
+
+			for _, char := range arr[startIndex:] {
 				result += string(char)
 			}
 
