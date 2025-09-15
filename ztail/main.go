@@ -23,13 +23,16 @@ func main() {
 		}
 	}
 
-	for _, arg := range args {
+	for index, arg := range args {
 		file, err := os.Open(arg)
 
 		if err != nil {
 			fmt.Printf("%v\n", err.Error())
 			flag = true
 		} else {
+			if index != 0 {
+				fmt.Printf("\n")
+			}
 			fmt.Printf("==> %v <==\n", arg)
 
 			fileInfo, _ := os.Stat(arg)
