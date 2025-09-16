@@ -83,9 +83,9 @@ func main() {
 	}
 
 	if rune(args[2][0]) == '*' {
-		if value1 >= value2 && result < value1 {
+		if value1 >= value2 && result < value1 && IsNegative1 == IsNegative2 {
 			return
-		} else if value1 < value2 && result < value2 {
+		} else if value1 < value2 && result < value2 && IsNegative1 == IsNegative2 {
 			return
 		}
 	}
