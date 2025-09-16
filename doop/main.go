@@ -72,14 +72,18 @@ func main() {
 		result *= -1
 	}
 
-	for result != 0 {
-		balance = result % 10
-		ReversePrint += string(rune(balance) + '0')
-		result /= 10
-	}
+	if result == 0 {
+		Print = "0"
+	} else {
+		for result != 0 {
+			balance = result % 10
+			ReversePrint += string(rune(balance) + '0')
+			result /= 10
+		}
 
-	for i := len(ReversePrint) - 1; i >= 0; i-- {
-		Print += string(ReversePrint[i])
+		for i := len(ReversePrint) - 1; i >= 0; i-- {
+			Print += string(ReversePrint[i])
+		}
 	}
 
 	Print += "\n"
