@@ -19,7 +19,7 @@ func main() {
 		return
 	}
 
-	if (rune(args[2][0]) != '/' || rune(args[2][0]) != '%') && args[3] == "0" {
+	if (rune(args[2][0]) == '/' || rune(args[2][0]) == '%') && args[3] == "0" {
 		return
 	}
 
