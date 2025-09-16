@@ -105,16 +105,6 @@ func main() {
 		}
 	}
 
-	if value1 > 9223372036854775807 {
-		return
-	} else if value2 > 9223372036854775807 {
-		return
-	} else if value1 < -9223372036854775808 {
-		return
-	} else if value2 < -9223372036854775808 {
-		return
-	}
-
 	Print += "\n"
 
 	os.Stdout.Write([]byte(Print))
