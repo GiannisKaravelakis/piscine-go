@@ -19,6 +19,10 @@ func main() {
 		return
 	}
 
+	if (rune(args[2][0]) != '/' || rune(args[2][0]) != '%') && args[2] == "0" {
+		return
+	}
+
 	for index, ch := range args[1] {
 		if index == 0 && ch == '-' {
 			IsNegative1 = true
