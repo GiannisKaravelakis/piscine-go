@@ -10,6 +10,7 @@ func main() {
 	IsNegative2 := false
 	value2 := 0
 	result := 0
+	PrintError := ""
 
 	if len(args) != 4 {
 		return
@@ -19,8 +20,10 @@ func main() {
 		return
 	}
 
-	if (rune(args[2][0]) == '/' || rune(args[2][0]) == '%') && args[3] == "0" {
-		return
+	if rune(args[2][0]) == '/' && args[3] == "0" {
+		PrintError = "No division by 0\n"
+	} else if rune(args[2][0]) == '%' && args[3] == "0" {
+		PrintError = "No modulo by 0\n"
 	}
 
 	for index, ch := range args[1] {
@@ -91,5 +94,10 @@ func main() {
 	}
 
 	Print += "\n"
-	os.Stdout.Write([]byte(Print))
+
+	if PrintError != "" {
+		os.Stdout.Write([]byte(PrintError))
+	} else {
+		os.Stdout.Write([]byte(Print))
+	}
 }
