@@ -82,5 +82,6 @@ func main() {
 		Print += string(ReversePrint[i])
 	}
 
+	Print += "\n"
 	os.Stdout.Write([]byte(Print))
 }
