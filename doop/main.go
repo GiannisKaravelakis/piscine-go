@@ -1,18 +1,15 @@
 package main
 
-import (
-	"fmt"
-	"os"
-)
+import "os"
 
 func main() {
-	fmt.Print("hello")
 	args := os.Args
 	IsNegative1 := false
-	var uvalue1 uint
+	// var uvalue1 uint
 	value1 := 0
 	IsNegative2 := false
 	value2 := 0
+	result := 0
 
 	if len(args) != 4 {
 		return
@@ -30,7 +27,7 @@ func main() {
 				return
 			}
 
-			uvalue1 = uvalue1*10 + uint(ch-'0')
+			value1 = value1*10 + int(ch-'0')
 		}
 	}
 
@@ -53,6 +50,37 @@ func main() {
 	if IsNegative2 {
 		value2 *= -1
 	}
-}
 
-// 9223372036854775807
+	if rune(args[2][0]) == '+' {
+		result = value1 + value2
+	} else if rune(args[2][0]) == '-' {
+		result = value1 - value2
+	} else if rune(args[2][0]) == '*' {
+		result = value1 * value2
+	} else if rune(args[2][0]) == '/' {
+		result = value1 / value2
+	} else if rune(args[2][0]) == '%' {
+		result = value1 % value2
+	}
+
+	balance := 0
+	ReversePrint := ""
+	Print := ""
+
+	if result < 0 {
+		Print += "-"
+		result *= -1
+	}
+
+	for result != 0 {
+		balance = result % 10
+		ReversePrint += string(rune(balance) + '0')
+		result /= 10
+	}
+
+	for i := len(ReversePrint) - 1; i >= 0; i-- {
+		Print += string(ReversePrint[i])
+	}
+
+	os.Stdout.Write([]byte(Print))
+}
