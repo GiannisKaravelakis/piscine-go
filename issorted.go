@@ -8,6 +8,10 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 		returnSlice = append(returnSlice, f(a[i], a[i+1]))
 	}
 
+	if len(returnSlice) == 0 {
+		return true
+	}
+
 	if returnSlice[0] < 0 {
 		checkValue *= -1
 	}
