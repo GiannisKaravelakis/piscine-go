@@ -97,6 +97,13 @@ func main() {
 		}
 	}
 
+	for j, ch := range Print {
+		if j == 0 && ch == '-' {
+			continue
+		} else if ch < 48 || ch > 57 {
+			return
+		}
+	}
 	Print += "\n"
 
 	os.Stdout.Write([]byte(Print))
