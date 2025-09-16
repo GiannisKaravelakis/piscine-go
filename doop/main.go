@@ -42,6 +42,10 @@ func main() {
 		}
 	}
 
+	if value1 < 0 {
+		return
+	}
+
 	if IsNegative1 {
 		value1 *= -1
 	}
@@ -56,6 +60,10 @@ func main() {
 
 			value2 = value2*10 + int(ch-'0')
 		}
+	}
+
+	if value2 < 0 {
+		return
 	}
 
 	if IsNegative2 {
