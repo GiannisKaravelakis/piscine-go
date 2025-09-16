@@ -82,6 +82,14 @@ func main() {
 		result = value1 % value2
 	}
 
+	if rune(args[2][0]) == '*' {
+		if value1 >= value2 && result < value1 {
+			return
+		} else if value1 < value2 && result < value2 {
+			return
+		}
+	}
+
 	balance := 0
 	ReversePrint := ""
 	Print := ""
