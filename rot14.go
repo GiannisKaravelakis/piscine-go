@@ -1,11 +1,11 @@
 package piscine
 
-func Rot14(s string) string {
-	result := ""
+import "github.com/01-edu/z01"
 
+func Rot14(s string) string {
 	for _, ch := range s {
-		result += string(rune(ch - 14))
+		z01.PrintRune(rune(ch - 14))
 	}
 
-	return result
+	return "\n"
 }
