@@ -1,8 +1,13 @@
 package piscine
 
 func Enigma(a ***int, b *int, c *******int, d ****int) {
-	*******c = ***a
-	****d = *******c
-	*b = ****d
-	***a = *b
+	tempa := ***a
+	tempb := *b
+	tempc := *******c
+	tempd := ****d
+
+	*******c = tempa
+	****d = tempc
+	*b = tempd
+	***a = tempb
 }
