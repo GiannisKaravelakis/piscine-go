@@ -12,7 +12,7 @@ func Rot14(s string) string {
 			}
 			if ch >= 97 && ch <= 122 {
 				if ch+14 > 122 {
-					ch = 97 + (ch + 97 - 122)
+					ch = 97 + (ch + 14 - 122)
 				}
 			}
 			result += string(rune(ch + 14))
@@ -23,3 +23,7 @@ func Rot14(s string) string {
 
 	return result
 }
+
+
+Rot14("How are you?") == "VÅÍ oÈs ÏÅË?" instead of "Vck ofs mci?"
+exit status 1
