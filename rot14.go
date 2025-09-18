@@ -4,7 +4,7 @@ func Rot14(s string) string {
 	result := ""
 
 	for _, ch := range s {
-		result += string(ch - 14)
+		result += string(rune(ch - 14))
 	}
 
 	return result
