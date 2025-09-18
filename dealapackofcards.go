@@ -3,12 +3,12 @@ package piscine
 import "fmt"
 
 func DealAPackOfCards(deck []int) {
-	// count := 0
-	for _, card := range deck {
-		for i := 0; i < 4; i++ {
-			//		for j := 0; j < count; j++ {
-			fmt.Printf("%v", card)
+	count := 0
+
+	for i := 1; i <= 4; i++ {
+		for j := 1; j <= 3; j++ {
+			fmt.Printf("%v", deck[i*count+j])
 		}
-		//	}
+		count++
 	}
 }
