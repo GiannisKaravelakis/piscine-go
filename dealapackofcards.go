@@ -7,10 +7,10 @@ import (
 )
 
 func DealAPackOfCards(deck []int) {
-	count := 0
+	count := 1
 
-	for i := 0; i <= 3; i++ {
-		fmt.Printf("Player %v:", i+1)
+	for i := 1; i <= 4; i++ {
+		fmt.Printf("Player %v: ", i+1)
 		for j := 1; j <= 3; j++ {
 			fmt.Printf("%v", deck[i*count+j-1])
 			if j != 3 {
