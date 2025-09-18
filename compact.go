@@ -7,7 +7,6 @@ func Compact(ptr *[]string) int {
 	for _, word := range *ptr {
 		if word != "" {
 			count++
-		} else {
 			slice = append(slice, word)
 		}
 	}
