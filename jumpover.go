@@ -6,7 +6,7 @@ func JumpOver(str string) string {
 		return "\n"
 	}
 	for index, ch := range str {
-		if index%3 == 0 && index != 0 {
+		if index+1%3 == 0 && index != 0 {
 			result += string(ch)
 		}
 	}
