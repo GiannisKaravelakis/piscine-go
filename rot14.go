@@ -23,7 +23,3 @@ func Rot14(s string) string {
 
 	return result
 }
-
-
-Rot14("How are you?") == "VÅÍ oÈs ÏÅË?" instead of "Vck ofs mci?"
-exit status 1
