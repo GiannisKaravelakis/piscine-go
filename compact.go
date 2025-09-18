@@ -12,7 +12,7 @@ func Compact(ptr *[]string) int {
 		}
 	}
 
-	*ptr = nil
+	*ptr = make([]string, count)
 	*ptr = slice
 
 	return count
