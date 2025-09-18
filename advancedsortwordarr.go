@@ -21,6 +21,7 @@ func AdvancedSortWordArr(a []string, f func(a, b string) int) {
 			flag = false
 		}
 	}
+
 	if !flag && posCheck > 0 {
 		for i := 0; i < len(a)-1; i++ {
 			for j := 0; j < len(a)-i-1; j++ {
