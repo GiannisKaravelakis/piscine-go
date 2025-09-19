@@ -16,11 +16,12 @@ func LoafOfBread(str string) string {
 		if flag {
 			result2 += string(result1[0])
 			flag = false
-		} else if i%5 == 0 {
+		} else if len(result2)%6 == 0 {
 			result2 += " "
-		} else {
-			result2 += string(result1[i])
+			continue
 		}
+		result2 += string(result1[i])
+
 	}
 	result2 += "\n"
 	return result2
