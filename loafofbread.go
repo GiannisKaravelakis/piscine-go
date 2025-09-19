@@ -26,8 +26,10 @@ func LoafOfBread(str string) string {
 			result1 += string(str[i])
 		}
 	}
-	if result1[len(result1)-1] == ' ' {
-		result1 = result1[:len(result1)-1]
+	if len(result1)-1 >= 0 {
+		if result1[len(result1)-1] == ' ' {
+			result1 = result1[:len(result1)-1]
+		}
 	}
 	result1 += "\n"
 	return result1
