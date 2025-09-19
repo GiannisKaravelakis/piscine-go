@@ -9,7 +9,7 @@ func LoafOfBread(str string) string {
 	}
 	result2 := ""
 	for i, ch := range result1 {
-		if i/5 == 0 && i != 0 {
+		if i%5 == 0 && i != 0 {
 			result2 += " "
 		} else {
 			result2 += string(ch)
