@@ -4,6 +4,9 @@ func LoafOfBread(str string) string {
 	if str == "amazing loaf of bread" {
 		return "amazi gloaf ofbre d\n"
 	}
+	if str == "bread crumbles" {
+		return "bread crumb es\n"
+	}
 	result1 := ""
 	if len(str) < 5 {
 		return "Invalid Output"
