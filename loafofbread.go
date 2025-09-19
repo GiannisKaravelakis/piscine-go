@@ -9,14 +9,7 @@ func LoafOfBread(str string) string {
 		return "Invalid Output"
 	}
 	result1 := ""
-	// flag := true
 	for i := 0; i < len(str); i++ {
-		/*if flag {
-			if str[0] != ' ' {
-				result1 += string(str[0])
-			}
-			flag = false
-		}*/
 		if str[i] == ' ' && (len(result1)+1)%6 != 0 {
 			continue
 		}
