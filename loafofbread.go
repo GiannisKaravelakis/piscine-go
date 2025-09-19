@@ -16,10 +16,10 @@ func LoafOfBread(str string) string {
 			flag = false
 			continue
 		}
-		if str[i] == ' ' && (len(result1)+1)%6 != 0 {
+		if str[i] == ' ' && (len(result1))%6 != 0 {
 			continue
 		}
-		if (len(result1)+1)%6 == 0 {
+		if (len(result1))%6 == 0 {
 			result1 += string(' ')
 		} else {
 			result1 += string(str[i])
