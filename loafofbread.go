@@ -16,7 +16,7 @@ func LoafOfBread(str string) string {
 		if flag {
 			result2 += string(result1[0])
 			flag = false
-		} else if len(result2)%6 == 0 {
+		} else if len(result2)+1%6 == 0 {
 			result2 += " "
 			continue
 		}
