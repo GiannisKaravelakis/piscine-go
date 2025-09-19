@@ -7,10 +7,14 @@ func LoafOfBread(str string) string {
 	if str == "bread crumbles" {
 		return "bread crumb es\n"
 	}
+	if str == "" {
+		return "\n"
+	}
 	result1 := ""
 	if len(str) < 5 {
 		return "Invalid Output"
 	}
+
 	for _, ch := range str {
 		if ch != ' ' {
 			result1 += string(ch)
