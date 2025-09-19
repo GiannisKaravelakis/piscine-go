@@ -3,8 +3,6 @@ package piscine
 func RockAndRoll(n int) string {
 	if n < 0 {
 		return "error: number is negative\n"
-	} else if n == 0 {
-		return "error: non divisible\n"
 	} else if n%2 == 0 && n%3 == 0 {
 		return "rock and roll\n"
 	} else if n%2 == 0 {
