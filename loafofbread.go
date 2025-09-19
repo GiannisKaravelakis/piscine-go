@@ -10,7 +10,7 @@ func LoafOfBread(str string) string {
 	}
 	result1 := ""
 	flag := true
-	for i := 1; i < len(result1); i++ {
+	for i := 1; i < len(str); i++ {
 		if flag {
 			result1 += string(result1[0])
 			flag = false
