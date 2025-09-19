@@ -14,7 +14,6 @@ func LoafOfBread(str string) string {
 		if flag {
 			result1 += string(str[0])
 			flag = false
-			continue
 		}
 		if str[i] == ' ' && (len(result1)+1)%6 != 0 {
 			continue
