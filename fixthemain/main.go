@@ -13,7 +13,7 @@ func PrintStr(s string) {
 }
 
 func OpenDoor(ptrDoor *Door) bool {
-	PrintStr("Door Closing...")
+	PrintStr("Door Opening...")
 	ptrDoor.state = "OPEN"
 	return true
 }
@@ -26,18 +26,12 @@ func CloseDoor(ptrDoor *Door) bool {
 
 func IsDoorOpen(ptrDoor *Door) bool {
 	PrintStr("is the Door opened ?")
-	if ptrDoor.state == "OPEN" {
-		return true
-	}
-	return false
+	return ptrDoor.state == "OPEN"
 }
 
 func IsDoorClose(ptrDoor *Door) bool {
 	PrintStr("is the Door closed ?")
-	if ptrDoor.state == "CLOSE" {
-		return true
-	}
-	return false
+	return ptrDoor.state == "CLOSE"
 }
 
 func main() {
