@@ -11,11 +11,15 @@ func LoafOfBread(str string) string {
 		}
 	}
 	result2 := ""
-	for i, ch := range result1 {
-		if i+1%6 == 0 && i != 0 {
+	flag := true
+	for i := 1; i < len(result1); i++ {
+		if flag {
+			result2 += string(result1[i])
+			flag = false
+		} else if i%6 == 0 {
 			result2 += " "
 		} else {
-			result2 += string(ch)
+			result2 += string(result1[i])
 		}
 	}
 	result2 += "\n"
