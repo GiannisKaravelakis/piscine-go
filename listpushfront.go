@@ -1,7 +1,7 @@
 package piscine
 
 func ListPushFront(l *List, data interface{}) {
-	firstNode := &NodeL{Data: data, Next: l.Tail}
+	firstNode := &NodeL{Data: data, Next: l.Head.Next}
 
 	if l.Head == nil {
 		l.Head = firstNode
