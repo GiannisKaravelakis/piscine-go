@@ -3,7 +3,7 @@ package piscine
 func ListForEach(l *List, f func(*NodeL)) {
 	current := l.Head
 	for current != nil {
-		f(l.Head)
+		f(current)
 		current = current.Next
 	}
 }
