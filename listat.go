@@ -1,20 +1,20 @@
 package piscine
 
-/*func ListAt(l *NodeL, pos int) *NodeL {
+func ListAt(l *NodeL, pos int) *NodeL {
 	count := 0
 
-	for l.Next != nil {
+	for l != nil {
 		if count == pos {
 			return l
 		}
 		count++
-		l.Next = l.Data
+		l = l.Next
 	}
 
 	return nil
-}*/
+}
 
-func ListAt(l *NodeL, pos int) *NodeL {
+/*func ListAt(l *NodeL, pos int) *NodeL {
 	if l == nil {
 		return nil
 	}
@@ -24,4 +24,4 @@ func ListAt(l *NodeL, pos int) *NodeL {
 	}
 
 	return ListAt(l.Next, pos-1)
-}
+}*/
