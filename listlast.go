@@ -4,5 +4,5 @@ func ListLast(l *List) interface{} {
 	if l.Head == nil {
 		return nil
 	}
-	return l.Head.Data
+	return l.Tail.Data
 }
