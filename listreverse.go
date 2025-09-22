@@ -5,7 +5,7 @@ func ListReverse(l *List) {
 	current := l.Head
 	l.Tail = l.Head
 
-	for l.Head != nil {
+	for current != nil {
 		next := current.Next
 		current.Next = previous
 		previous = current
