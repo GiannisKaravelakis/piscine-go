@@ -14,8 +14,9 @@ func SortListInsert(l *NodeI, data_ref int) *NodeI {
 				return newNode
 			} else {
 				previous.Next = newNode
+				return l
 			}
-			return l
+
 		}
 		previous = current
 		current = current.Next
