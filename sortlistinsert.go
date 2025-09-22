@@ -8,9 +8,9 @@ func SortListInsert(l *NodeI, data_ref int) *NodeI {
 		return &NodeI{Data: data_ref}
 	}
 	for current != nil {
-		if current.Data < data_ref {
-			newNode := &NodeI{Data: data_ref, Next: current.Next}
-			current.Next = newNode
+		if current.Data > data_ref {
+			newNode := &NodeI{Data: data_ref, Next: previous.Next}
+			previous.Next = newNode
 			return l
 		}
 		previous = current
