@@ -19,7 +19,7 @@ func ListSort(l *NodeI) *NodeI {
 	for unsortedSize > 0 {
 		current = l
 		index := 0
-		for index < unsortedSize {
+		for index < unsortedSize-1 {
 			if current.Data > current.Next.Data {
 				current.Data, current.Next.Data = current.Next.Data, current.Data
 			}
