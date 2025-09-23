@@ -5,6 +5,10 @@ func BTreeSearchItem(root *TreeNode, elem string) *TreeNode {
 	current := root
 
 	for current != nil || len(stack) > 0 {
+		if len(stack) > 0 {
+			current = stack[len(stack)-1]
+			stack = stack[:len(stack)-1]
+		}
 		for current != nil {
 			if current.Right != nil {
 				stack = append(stack, current.Right)
@@ -13,11 +17,6 @@ func BTreeSearchItem(root *TreeNode, elem string) *TreeNode {
 				return current
 			}
 			current = current.Left
-		}
-
-		if len(stack) > 0 {
-			current = stack[len(stack)-1]
-			stack = stack[:len(stack)-1]
 		}
 	}
 
