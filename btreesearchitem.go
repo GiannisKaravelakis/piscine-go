@@ -14,7 +14,7 @@ func BTreeSearchItem(root *TreeNode, elem string) *TreeNode {
 				stack = append(stack, current.Right)
 			}
 			if current.Data == elem {
-				return current
+				return current.Parent
 			}
 			current = current.Left
 		}
