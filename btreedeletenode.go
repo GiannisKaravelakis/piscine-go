@@ -1,47 +1,42 @@
 package piscine
 
 func BTreeDeleteNode(root, node *TreeNode) *TreeNode {
-	if node.Right != nil {
-		node.Right.Parent = node.Parent
-		if node.Left != nil {
-			node.Left.Parent = node.Right
-		}
-		if node.Parent.Left != nil {
-			if node.Parent.Left == node {
-				node.Parent.Left = node.Right
-			} else if node.Parent.Right == node {
-				node.Parent.Right = node.Left
-			}
-		} else {
-			node.Parent.Right = node.Right
-		}
+	if root == nil || node == nil {
+		return root
 	}
 
-	if node.Left != nil {
-		node.Left.Parent = node.Parent
+	// If the node to delete has smaller value, go left
+	if node.Data < root.Data {
+		root.Left = BTreeDeleteNode(root.Left, node)
+	} else if node.Data > root.Data {
+		// If the node to delete has greater value, go right
+		root.Right = BTreeDeleteNode(root.Right, node)
+	} else {
+		// Node found - delete it
 
-		if node.Parent.Left != nil {
-			if node.Parent.Left == node {
-				node.Parent.Left = node.Left
-			} else if node.Parent.Right == node {
-				node.Parent.Right = node.Left
-			}
-		} else {
-			node.Parent.Right = node.Left
+		// Case 1: no child or one child
+		if root.Left == nil {
+			return root.Right
+		} else if root.Right == nil {
+			return root.Left
 		}
-	}
 
-	if node.Right == nil && node.Left == nil {
-		if node.Parent.Left != nil {
-			if node.Parent.Left == node {
-				node.Parent.Left = nil
-			} else if node.Parent.Right == node {
-				node.Parent.Right = node.Left
-			}
-		} else {
-			node.Parent.Right = nil
-		}
+		// Case 2: two children
+		// Find the inorder successor (smallest in right subtree)
+		minNode := findMin(root.Right)
+		root.Data = minNode.Data
+
+		// Delete the inorder successor
+		root.Right = BTreeDeleteNode(root.Right, minNode)
 	}
 
 	return root
+}
+
+func findMin(node *TreeNode) *TreeNode {
+	current := node
+	for current.Left != nil {
+		current = current.Left
+	}
+	return current
 }
