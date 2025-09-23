@@ -1,7 +1,5 @@
 package piscine
 
-import "fmt"
-
 func BTreeSearchItem(root *TreeNode, elem string) *TreeNode {
 	stack := []*TreeNode{}
 	current := root
@@ -10,7 +8,6 @@ func BTreeSearchItem(root *TreeNode, elem string) *TreeNode {
 		if len(stack) > 0 {
 			current = stack[len(stack)-1]
 			stack = stack[:len(stack)-1]
-			fmt.Println("test1")
 		}
 		for current != nil {
 			if current.Right != nil {
@@ -20,7 +17,6 @@ func BTreeSearchItem(root *TreeNode, elem string) *TreeNode {
 				return current
 			}
 			current = current.Left
-			fmt.Println("test2")
 		}
 	}
 
