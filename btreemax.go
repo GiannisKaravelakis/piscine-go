@@ -12,7 +12,7 @@ func BTreeMax(root *TreeNode) *TreeNode {
 func MaxTreeValue(root *TreeNode, max **TreeNode, value *string) {
 	if root != nil {
 		if root.Data > *value {
-			max = &root
+			*max = root
 			*value = root.Data
 		}
 
