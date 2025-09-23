@@ -6,6 +6,6 @@ func BTreeTransplant(root, node, rplc *TreeNode) *TreeNode {
 	} else {
 		node.Parent.Right = rplc
 	}
-	// rlpc.Parent = node.Parent
+	node.Parent = nil
 	return root
 }
