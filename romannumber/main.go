@@ -66,28 +66,6 @@ func main() {
 		}
 	}
 
-	println(calcResult)
-	println(romanResult)
-	/*
-	   const reverseSortedPairs = Object.entries(numeralMap).sort(([, valueA], [, valueB]) => valueB - valueA);
-	   const mathHistory = [];
-
-	   	for remainingValue > 0 {
-	   	    for (const [symbol, value] of reverseSortedPairs) {
-	   	        const isPowerOfTen = Math.log10(value) % 1 === 0;
-	   	        const negatingValue = isPowerOfTen ? value / 10 : value / 5;
-	   	        const valueWithNegative = value - negatingValue;
-	   	        const negatingSymbol = reverseSortedPairs.find(([, value]) => value === negatingValue)?.[0];
-	   	        if (remainingValue >= value) {
-	   	            remainingValue -= value;
-	   	            mathHistory.push(symbol);
-	   	        } else if (remainingValue >= valueWithNegative && negatingSymbol) {
-	   	            remainingValue -= valueWithNegative;
-	   	            mathHistory.push(negatingSymbol + symbol);
-	   	        }
-	   	    }
-	   	}
-
-	   return mathHistory;
-	*/
+	fmt.Println(calcResult)
+	fmt.Println(romanResult)
 }
