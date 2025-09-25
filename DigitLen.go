@@ -1,0 +1,23 @@
+package piscine
+
+func DigitLen(n, base int) int {
+	if base < 2 || base > 36 {
+		return -1
+	}
+
+	count := 0
+
+	if n < 0 {
+		for base != 0 {
+			count++
+			base /= 10
+		}
+	} else {
+		for n != 0 {
+			count++
+			n /= base
+		}
+	}
+
+	return count
+}
