@@ -1,4 +1,4 @@
-module platform.zone01.gr/git/gkaravel/piscine-go
+module piscine
 
 go 1.24.6
 
